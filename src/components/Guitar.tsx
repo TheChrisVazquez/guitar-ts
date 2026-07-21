@@ -1,6 +1,7 @@
-export default function Guitar({ guitar, addToCart }) {
-    const { name, price, image, description } = guitar
+import type { Guitar } from "../types"
 
+export default function Guitar({ guitar, addToCart }: { guitar: Guitar, addToCart: (item: Guitar) => void }) {
+    const { name, price, image, description } = guitar
 
     return (
         <div className="col-md-6 col-lg-4 my-4 row align-items-center">
